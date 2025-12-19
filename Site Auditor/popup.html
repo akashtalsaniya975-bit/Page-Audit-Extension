@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SEO Audit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="header-bar">
+  <h1>SEO Page Audit</h1>
+  <button id="download-btn">Download</button>
+</div>
+
+<div class="tabs">
+  <button class="tab active" data-tab="meta">Meta Details</button>
+  <button class="tab" data-tab="headers">Headers</button>
+  <button class="tab" data-tab="images">Images</button>
+  <button class="tab" data-tab="schema">Schema</button>
+  <button class="tab" data-tab="keyword">Keyword</button>
+</div>
+
+<div id="meta" class="tab-content active"></div>
+<div id="headers" class="tab-content"></div>
+<div id="images" class="tab-content"></div>
+<div id="schema" class="tab-content"></div>
+<div id="keyword" class="tab-content"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>

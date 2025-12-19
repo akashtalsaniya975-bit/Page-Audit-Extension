@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Page SEO Audit Extension",
+  "description": "Instant on-page SEO audit for the active page",
+  "version": "1.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "audit-icon.png",
+      "48": "audit-icon.png",
+      "128": "audit-icon.png"
+    }
+  },
+  "icons": {
+    "16": "audit-icon.png",
+    "48": "audit-icon.png",
+    "128": "audit-icon.png"
+  }
+}
